@@ -6,6 +6,10 @@
 
 Repository: [https://github.com/gabrielguimaraessani/ordered-chain-moving-competitor](https://github.com/gabrielguimaraessani/ordered-chain-moving-competitor)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25749258.svg)](https://doi.org/10.5281/zenodo.25749258)
+
+This version (v1.0.0) is archived on Zenodo. Version DOI: [10.5281/zenodo.25749258](https://doi.org/10.5281/zenodo.25749258). Concept DOI (all versions): [10.5281/zenodo.25749257](https://doi.org/10.5281/zenodo.25749257). Zenodo record: https://zenodo.org/records/25749258
+
 Computer-assisted mathematical preprint prepared with OpenAI ChatGPT assistance in computation, proof development and writing. Exact scripts check finite certificates; the geometric proofs await independent mathematical review.
 
 ## The question

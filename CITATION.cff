@@ -11,6 +11,17 @@ authors:
 license: CC-BY-4.0
 repository-code: "https://github.com/gabrielguimaraessani/ordered-chain-moving-competitor"
 url: "https://github.com/gabrielguimaraessani/ordered-chain-moving-competitor/tree/v1.0.0"
+doi: "10.5281/zenodo.25749258"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25749258"
+    description: "Version DOI for release v1.0.0 on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25749257"
+    description: "Concept DOI representing all versions on Zenodo"
+  - type: url
+    value: "https://zenodo.org/records/25749258"
+    description: "Zenodo record for release v1.0.0"
 keywords:
   - "ordered rational differences"
   - "rational difference chains"
@@ -31,7 +42,8 @@ preferred-citation:
   year: 2026
   version: "1.0.0"
   notes: "Mathematics preprint with computational supplements."
-  url: "https://github.com/gabrielguimaraessani/ordered-chain-moving-competitor/tree/v1.0.0"
+  url: "https://doi.org/10.5281/zenodo.25749258"
+  doi: "10.5281/zenodo.25749258"
 references:
   - type: unpublished
     authors:
