@@ -1,0 +1,5 @@
+All triples from the four frame points have rank 3.
+All 768 labellings, 28 by 21 system. Ranks and frequencies [(20, 2), (21, 766)]
+Solutions only for identity and reversal.
+Seven quadratic evaluations have rank 6. The differences span dimension 3.
+All checks passed.
